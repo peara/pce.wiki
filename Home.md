@@ -2,10 +2,10 @@ Welcome to the pce wiki!
 
 ## Checklists:
 - [ ] Plasma Cash main chain contract
-  - [ ] Deposit
-  - [ ] Exit
-  - [ ] ChallengeType1
-  - [ ] ChallengeType2
+  - [x] Deposit
+  - [x] Exit
+  - [x] ChallengeType1
+  - [x] ChallengeType2
   - [ ] ChallengeType3
   - [ ] Atomic swap
 - [ ] Sidechain
