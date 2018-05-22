@@ -12,6 +12,7 @@ Welcome to the pce wiki!
   - [ ] Cosmos-based chain
   - [ ] EVM enabled
   - [ ] Token Contract
+  - [ ] Random beacon
 - [ ] Client
   - [ ] Mainchain watcher
   - [ ] Sidechain watcher
