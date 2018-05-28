@@ -8,11 +8,15 @@ Welcome to the pce wiki!
   - [x] ChallengeType2
   - [ ] ChallengeType3
   - [ ] Atomic swap
-- [ ] Sidechain
+- [ ] Sidechain (phase 2)
   - [ ] Cosmos-based chain
   - [ ] EVM enabled
-  - [ ] Token Contract
-  - [ ] Random beacon
+ - [ ] Random beacon
+- [ ] Contract on sidechain
+  - [ ] Mint
+  - [ ] Burn
+  - [ ] Transfer
+  - [ ] Atomic swap
 - [ ] Client
   - [ ] Mainchain watcher
   - [ ] Sidechain watcher
